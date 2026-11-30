@@ -1,13 +1,5 @@
 # Portfolio Optimization
 
-I'm a math student at the University of Vienna. I wanted to actually use the
-math I'm learning (linear algebra, probability, optimization) on something
-real, so I built this: a tool that figures out the best way to split money
-across 10 assets, and then tests whether that "best" way actually holds up
-over time.
-
-## What it does
-
 1. Builds the efficient frontier for a 10-asset portfolio (the curve of
    best-possible return for each level of risk)
 2. Finds the exact max-Sharpe and min-volatility portfolios using
